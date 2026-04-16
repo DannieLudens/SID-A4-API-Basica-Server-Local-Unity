@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "cKnFRvY/L1Q=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ardil\\Documents\\MiAPI\\MiAPI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ardil\\.nuget\\packages\\newtonsoft.json\\13.0.4\\newtonsoft.json.13.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,17 @@
+C:\Users\ardil\Documents\MiAPI\bin\Debug\net10.0\MiAPI.exe
+C:\Users\ardil\Documents\MiAPI\bin\Debug\net10.0\MiAPI.deps.json
+C:\Users\ardil\Documents\MiAPI\bin\Debug\net10.0\MiAPI.runtimeconfig.json
+C:\Users\ardil\Documents\MiAPI\bin\Debug\net10.0\MiAPI.dll
+C:\Users\ardil\Documents\MiAPI\bin\Debug\net10.0\MiAPI.pdb
+C:\Users\ardil\Documents\MiAPI\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\ardil\Documents\MiAPI\obj\Debug\net10.0\MiAPI.csproj.AssemblyReference.cache
+C:\Users\ardil\Documents\MiAPI\obj\Debug\net10.0\MiAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ardil\Documents\MiAPI\obj\Debug\net10.0\MiAPI.AssemblyInfoInputs.cache
+C:\Users\ardil\Documents\MiAPI\obj\Debug\net10.0\MiAPI.AssemblyInfo.cs
+C:\Users\ardil\Documents\MiAPI\obj\Debug\net10.0\MiAPI.csproj.CoreCompileInputs.cache
+C:\Users\ardil\Documents\MiAPI\obj\Debug\net10.0\MiAPI.csproj.Up2Date
+C:\Users\ardil\Documents\MiAPI\obj\Debug\net10.0\MiAPI.dll
+C:\Users\ardil\Documents\MiAPI\obj\Debug\net10.0\refint\MiAPI.dll
+C:\Users\ardil\Documents\MiAPI\obj\Debug\net10.0\MiAPI.pdb
+C:\Users\ardil\Documents\MiAPI\obj\Debug\net10.0\MiAPI.genruntimeconfig.cache
+C:\Users\ardil\Documents\MiAPI\obj\Debug\net10.0\ref\MiAPI.dll
